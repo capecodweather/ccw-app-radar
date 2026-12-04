@@ -2,17 +2,35 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-04T19:32:14.261116Z",
+  "generated_at": "2026-12-04T19:34:26.531802Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-04T19:32:00Z",
+  "latest_valid_time": "2026-12-04T19:34:00Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 0,
+  "feature_count": 1,
   "errors": [],
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.14513,
+          40.69992
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-04T19:33:20Z",
+        "age_minutes": 1.1,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263381933000_e20263381933200_c20263381933213.nc",
+        "energy_j": 2.285142002245123e-15,
+        "area_m2": 72943688.0
+      }
+    }
+  ]
 }
