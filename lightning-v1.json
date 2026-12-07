@@ -2,16 +2,16 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-07T09:40:09.507273Z",
+  "generated_at": "2026-12-07T09:42:09.991981Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-07T09:39:40Z",
+  "latest_valid_time": "2026-12-07T09:42:00Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 3,
+  "feature_count": 4,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
@@ -26,7 +26,7 @@
       },
       "properties": {
         "valid_time": "2026-12-07T09:33:40Z",
-        "age_minutes": 6.5,
+        "age_minutes": 8.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263410933200_e20263410933400_c20263410933415.nc",
         "energy_j": 1.1828466808458393e-13,
         "area_m2": 559438400.0
@@ -43,7 +43,7 @@
       },
       "properties": {
         "valid_time": "2026-12-07T09:34:40Z",
-        "age_minutes": 5.5,
+        "age_minutes": 7.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263410934200_e20263410934400_c20263410934415.nc",
         "energy_j": 4.4284972959768645e-14,
         "area_m2": 270257888.0
@@ -60,10 +60,27 @@
       },
       "properties": {
         "valid_time": "2026-12-07T09:38:40Z",
-        "age_minutes": 1.5,
+        "age_minutes": 3.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263410938200_e20263410938400_c20263410938414.nc",
         "energy_j": 2.5028414128540344e-13,
         "area_m2": 1040897280.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.97109,
+          43.40428
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-07T09:40:00Z",
+        "age_minutes": 2.2,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263410939400_e20263410940000_c20263410940016.nc",
+        "energy_j": 4.222834376014367e-13,
+        "area_m2": 560048832.0
       }
     }
   ]
