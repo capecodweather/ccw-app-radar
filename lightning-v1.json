@@ -2,9 +2,9 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-07T21:30:12.330413Z",
+  "generated_at": "2026-12-07T21:32:12.416493Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-07T21:30:00Z",
+  "latest_valid_time": "2026-12-07T21:31:40Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
@@ -20,30 +20,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -67.70538,
-          38.33268
-        ]
-      },
-      "properties": {
-        "valid_time": "2026-12-07T21:21:00Z",
-        "age_minutes": 9.2,
-        "source_file": "OR_GLM-L2-LCFA_G19_s20263412120400_e20263412121000_c20263412121015.nc",
-        "energy_j": 1.4285093764897054e-14,
-        "area_m2": 138257280.0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -67.61829,
           38.34295
         ]
       },
       "properties": {
         "valid_time": "2026-12-07T21:24:40Z",
-        "age_minutes": 5.5,
+        "age_minutes": 7.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263412124200_e20263412124400_c20263412124416.nc",
         "energy_j": 8.928479429317487e-14,
         "area_m2": 345948416.0
@@ -60,7 +43,7 @@
       },
       "properties": {
         "valid_time": "2026-12-07T21:26:40Z",
-        "age_minutes": 3.5,
+        "age_minutes": 5.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263412126200_e20263412126400_c20263412126415.nc",
         "energy_j": 6.728488209303829e-14,
         "area_m2": 414924448.0
@@ -77,7 +60,7 @@
       },
       "properties": {
         "valid_time": "2026-12-07T21:27:20Z",
-        "age_minutes": 2.9,
+        "age_minutes": 4.9,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263412127000_e20263412127200_c20263412127216.nc",
         "energy_j": 7.22848633705718e-14,
         "area_m2": 483747904.0
@@ -94,10 +77,27 @@
       },
       "properties": {
         "valid_time": "2026-12-07T21:29:00Z",
-        "age_minutes": 1.2,
+        "age_minutes": 3.2,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263412128400_e20263412129000_c20263412129018.nc",
         "energy_j": 2.028507028149773e-14,
         "area_m2": 276361952.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.5278,
+          38.3202
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-07T21:30:20Z",
+        "age_minutes": 1.9,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263412130000_e20263412130200_c20263412130214.nc",
+        "energy_j": 1.0228474425950929e-13,
+        "area_m2": 553029120.0
       }
     }
   ]
