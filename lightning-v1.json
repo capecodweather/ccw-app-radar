@@ -2,9 +2,9 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-07T11:16:15.727659Z",
+  "generated_at": "2026-12-07T11:18:36.160888Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-07T11:16:00Z",
+  "latest_valid_time": "2026-12-07T11:18:20Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
@@ -20,30 +20,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.85473,
-          43.65186
-        ]
-      },
-      "properties": {
-        "valid_time": "2026-12-07T11:07:20Z",
-        "age_minutes": 8.9,
-        "source_file": "OR_GLM-L2-LCFA_G19_s20263411107000_e20263411107200_c20263411107215.nc",
-        "energy_j": 1.8028441695246145e-13,
-        "area_m2": 352357696.0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -74.67456,
           43.38042
         ]
       },
       "properties": {
         "valid_time": "2026-12-07T11:12:20Z",
-        "age_minutes": 3.9,
+        "age_minutes": 6.3,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263411112000_e20263411112200_c20263411112214.nc",
         "energy_j": 2.612841041617353e-13,
         "area_m2": 629635264.0
@@ -60,10 +43,27 @@
       },
       "properties": {
         "valid_time": "2026-12-07T11:16:00Z",
-        "age_minutes": 0.3,
+        "age_minutes": 2.6,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263411115400_e20263411116000_c20263411116014.nc",
         "energy_j": 4.928495084917037e-14,
         "area_m2": 293300768.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6463,
+          43.83135
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-07T11:17:40Z",
+        "age_minutes": 0.9,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263411117200_e20263411117400_c20263411117415.nc",
+        "energy_j": 1.6428447957485964e-13,
+        "area_m2": 353731104.0
       }
     }
   ]
