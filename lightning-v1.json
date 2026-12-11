@@ -2,36 +2,19 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-11T19:50:28.630020Z",
+  "generated_at": "2026-12-11T19:52:12.203871Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-11T19:50:00Z",
+  "latest_valid_time": "2026-12-11T19:52:00Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 4,
+  "feature_count": 3,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -69.92696,
-          40.93847
-        ]
-      },
-      "properties": {
-        "valid_time": "2026-12-11T19:41:20Z",
-        "age_minutes": 9.1,
-        "source_file": "OR_GLM-L2-LCFA_G19_s20263451941000_e20263451941200_c20263451941220.nc",
-        "energy_j": 3.2851378765869988e-15,
-        "area_m2": 66229208.0
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -43,7 +26,7 @@
       },
       "properties": {
         "valid_time": "2026-12-11T19:47:20Z",
-        "age_minutes": 3.1,
+        "age_minutes": 4.9,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263451947000_e20263451947200_c20263451947219.nc",
         "energy_j": 1.6382785969840108e-12,
         "area_m2": 820235008.0
@@ -60,7 +43,7 @@
       },
       "properties": {
         "valid_time": "2026-12-11T19:48:40Z",
-        "age_minutes": 1.8,
+        "age_minutes": 3.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263451948200_e20263451948400_c20263451948420.nc",
         "energy_j": 2.285142002245123e-15,
         "area_m2": 68976040.0
@@ -77,7 +60,7 @@
       },
       "properties": {
         "valid_time": "2026-12-11T19:49:00Z",
-        "age_minutes": 1.5,
+        "age_minutes": 3.2,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263451948400_e20263451949000_c20263451949024.nc",
         "energy_j": 2.0128434238386034e-13,
         "area_m2": 273462528.0
