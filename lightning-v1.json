@@ -2,16 +2,16 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-11T22:02:12.099781Z",
+  "generated_at": "2026-12-11T22:04:17.042506Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-11T22:01:40Z",
+  "latest_valid_time": "2026-12-11T22:04:00Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 3,
+  "feature_count": 4,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
@@ -26,7 +26,7 @@
       },
       "properties": {
         "valid_time": "2026-12-11T21:59:20Z",
-        "age_minutes": 2.9,
+        "age_minutes": 5.0,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263452159000_e20263452159200_c20263452159217.nc",
         "energy_j": 1.4285093764897054e-14,
         "area_m2": 137494272.0
@@ -43,7 +43,7 @@
       },
       "properties": {
         "valid_time": "2026-12-11T22:00:40Z",
-        "age_minutes": 1.5,
+        "age_minutes": 3.6,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263452200200_e20263452200400_c20263452200413.nc",
         "energy_j": 1.421279435288858e-12,
         "area_m2": 1098733440.0
@@ -60,10 +60,27 @@
       },
       "properties": {
         "valid_time": "2026-12-11T22:01:20Z",
-        "age_minutes": 0.9,
+        "age_minutes": 3.0,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263452201000_e20263452201200_c20263452201215.nc",
         "energy_j": 7.828483819310658e-14,
         "area_m2": 343659392.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.33006,
+          37.94047
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-11T22:02:20Z",
+        "age_minutes": 2.0,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263452202000_e20263452202200_c20263452202215.nc",
+        "energy_j": 6.29282596083941e-13,
+        "area_m2": 617732352.0
       }
     }
   ]
