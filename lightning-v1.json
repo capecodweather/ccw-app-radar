@@ -2,16 +2,16 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-12T04:04:12.307565Z",
+  "generated_at": "2026-12-12T04:06:13.828373Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-12T04:04:00Z",
+  "latest_valid_time": "2026-12-12T04:06:00Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 3,
+  "feature_count": 4,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
@@ -26,7 +26,7 @@
       },
       "properties": {
         "valid_time": "2026-12-12T04:00:00Z",
-        "age_minutes": 4.2,
+        "age_minutes": 6.2,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263460359400_e20263460400000_c20263460400013.nc",
         "energy_j": 1.4152794604663232e-12,
         "area_m2": 546162048.0
@@ -43,7 +43,7 @@
       },
       "properties": {
         "valid_time": "2026-12-12T04:03:00Z",
-        "age_minutes": 1.2,
+        "age_minutes": 3.2,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263460402400_e20263460403000_c20263460403016.nc",
         "energy_j": 5.285129837028987e-15,
         "area_m2": 132611016.0
@@ -60,10 +60,27 @@
       },
       "properties": {
         "valid_time": "2026-12-12T04:03:40Z",
-        "age_minutes": 0.5,
+        "age_minutes": 2.6,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263460403200_e20263460403400_c20263460403416.nc",
         "energy_j": 9.952811144686713e-13,
         "area_m2": 613917312.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.71864,
+          38.66303
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-12T04:05:20Z",
+        "age_minutes": 0.9,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263460405000_e20263460405200_c20263460405214.nc",
+        "energy_j": 3.4542711573049e-12,
+        "area_m2": 1317106688.0
       }
     }
   ]
