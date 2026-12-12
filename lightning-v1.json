@@ -2,16 +2,16 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-12T08:24:10.847624Z",
+  "generated_at": "2026-12-12T08:25:27.415337Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-12T08:23:40Z",
+  "latest_valid_time": "2026-12-12T08:25:20Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 3,
+  "feature_count": 4,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
@@ -26,7 +26,7 @@
       },
       "properties": {
         "valid_time": "2026-12-12T08:16:40Z",
-        "age_minutes": 7.5,
+        "age_minutes": 8.8,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263460816200_e20263460816400_c20263460816418.nc",
         "energy_j": 1.5162790727857312e-12,
         "area_m2": 1034182784.0
@@ -43,7 +43,7 @@
       },
       "properties": {
         "valid_time": "2026-12-12T08:20:20Z",
-        "age_minutes": 3.8,
+        "age_minutes": 5.1,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263460820000_e20263460820200_c20263460820213.nc",
         "energy_j": 6.352825709064758e-13,
         "area_m2": 687318784.0
@@ -60,10 +60,27 @@
       },
       "properties": {
         "valid_time": "2026-12-12T08:22:00Z",
-        "age_minutes": 2.2,
+        "age_minutes": 3.5,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263460821400_e20263460822000_c20263460822019.nc",
         "energy_j": 4.928495084917037e-14,
         "area_m2": 206012512.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.71933,
+          38.17646
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-12T08:24:40Z",
+        "age_minutes": 0.8,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263460824200_e20263460824400_c20263460824414.nc",
+        "energy_j": 1.1028471294831019e-13,
+        "area_m2": 274835936.0
       }
     }
   ]
