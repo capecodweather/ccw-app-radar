@@ -2,16 +2,16 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-13T20:15:43.265082Z",
+  "generated_at": "2026-12-13T20:18:03.348811Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-13T20:15:20Z",
+  "latest_valid_time": "2026-12-13T20:17:40Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 2,
+  "feature_count": 4,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
@@ -26,7 +26,7 @@
       },
       "properties": {
         "valid_time": "2026-12-13T20:09:40Z",
-        "age_minutes": 6.1,
+        "age_minutes": 8.4,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263472009200_e20263472009400_c20263472009421.nc",
         "energy_j": 2.285142002245123e-15,
         "area_m2": 69128640.0
@@ -43,10 +43,44 @@
       },
       "properties": {
         "valid_time": "2026-12-13T20:14:40Z",
-        "age_minutes": 1.1,
+        "age_minutes": 3.4,
         "source_file": "OR_GLM-L2-LCFA_G19_s20263472014200_e20263472014400_c20263472014420.nc",
         "energy_j": 2.285142002245123e-15,
         "area_m2": 65771400.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.40178,
+          38.90134
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-13T20:16:40Z",
+        "age_minutes": 1.4,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263472016200_e20263472016400_c20263472016419.nc",
+        "energy_j": 2.285142002245123e-15,
+        "area_m2": 69586448.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.99527,
+          42.71122
+        ]
+      },
+      "properties": {
+        "valid_time": "2026-12-13T20:17:20Z",
+        "age_minutes": 0.7,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263472017000_e20263472017200_c20263472017217.nc",
+        "energy_j": 1.4285093764897054e-14,
+        "area_m2": 275598944.0
       }
     }
   ]
