@@ -2,16 +2,16 @@
   "schema": "ccw-lightning-feed-v1",
   "source": "NOAA GOES-East GLM-L2-LCFA",
   "satellite": "noaa-goes19",
-  "generated_at": "2026-12-13T20:26:18.471263Z",
+  "generated_at": "2026-12-13T20:28:12.456484Z",
   "lookback_minutes": 10,
-  "latest_valid_time": "2026-12-13T20:26:00Z",
+  "latest_valid_time": "2026-12-13T20:28:00Z",
   "bounds": {
     "west": -76.97986607182095,
     "east": -65.87464449241776,
     "south": 37.9311348776695,
     "north": 45.92394244189266
   },
-  "feature_count": 2,
+  "feature_count": 1,
   "errors": [],
   "type": "FeatureCollection",
   "features": [
@@ -20,33 +20,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -73.40178,
-          38.90134
+          -75.63766,
+          41.35026
         ]
       },
       "properties": {
-        "valid_time": "2026-12-13T20:16:40Z",
-        "age_minutes": 9.6,
-        "source_file": "OR_GLM-L2-LCFA_G19_s20263472016200_e20263472016400_c20263472016419.nc",
-        "energy_j": 2.285142002245123e-15,
-        "area_m2": 69586448.0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.99527,
-          42.71122
-        ]
-      },
-      "properties": {
-        "valid_time": "2026-12-13T20:17:20Z",
-        "age_minutes": 9.0,
-        "source_file": "OR_GLM-L2-LCFA_G19_s20263472017000_e20263472017200_c20263472017217.nc",
-        "energy_j": 1.4285093764897054e-14,
-        "area_m2": 275598944.0
+        "valid_time": "2026-12-13T20:27:00Z",
+        "age_minutes": 1.2,
+        "source_file": "OR_GLM-L2-LCFA_G19_s20263472026400_e20263472027000_c20263472027022.nc",
+        "energy_j": 1.2285101592696829e-14,
+        "area_m2": 133374024.0
       }
     }
   ]
